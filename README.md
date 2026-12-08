@@ -15,12 +15,11 @@ A one-page Databricks App that watches beauty products from sallybeauty.com:
 - **Right column** — the *Semantic news search* card; its results scroll inside their own ~420px pane.
 - Below 1000px window width the two columns stack into one.
 - Row actions: **Similar** (recommendation modal — only matches ≥ 50% similarity are shown, each labeled with its match %), **News** (news modal), **Remove**.
-![beauty-wishlist-app](static/buttons.png)
 ![beauty-wishlist-app](static/homepage.png)
-![beauty-wishlist-app](static/logo.png)
-![beauty-wishlist-app](static/news button.png)
-![beauty-wishlist-app](static/semantic search AI.png)
+![beauty-wishlist-app](static/buttons.png)
+![beauty-wishlist-app](static/news_button.png)
 ![beauty-wishlist-app](static/similar.png)
+![beauty-wishlist-app](static/semantic_search_AI.png)
 ## Secrets
 
 `setup_secrets.py` is a one-time helper (run from a notebook: `%sh python setup_secrets.py`) that creates the secret scopes/ACLs and prompts for the scraper key and Lakebase URL. It does **not** register app-level resources — see the next section.
